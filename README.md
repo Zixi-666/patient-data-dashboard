@@ -1,8 +1,8 @@
 # Patient Data Dashboard
 
-**University coursework case study | Java web development | 2026**
+**Individual university coursework case study | Java web development | 2026**
 
-An educational web application for exploring, managing and summarising structured patient records. This case study documents the original UCL Object-Oriented Programming coursework at a high level, rather than distributing an assessed solution.
+An educational web application for exploring, managing and summarising structured patient records. Developed as an individual first-year Object-Oriented Programming coursework project at UCL. This portfolio case study describes the project at a high level rather than distributing an assessed solution.
 
 ## Project features
 
@@ -26,6 +26,6 @@ The project illustrates object-oriented design, server-side Java, web-layer sepa
 
 ## Privacy and academic integrity
 
-This is a documentation-only portfolio draft. Original assessed coursework, supplied datasets, private feedback, and generated build artifacts are intentionally excluded. No patient records are included. The application has not been independently rebuilt or tested for this portfolio review, and it is not intended for clinical or production use.
+This is a documentation-only portfolio case study. Original assessed coursework, supplied datasets, private feedback, and generated build artifacts are intentionally excluded. No patient records are included. The application has not been independently rebuilt or tested for this portfolio review, and it is not intended for clinical or production use.
 
 Portfolio documentation was prepared with AI assistance from the original submitted project; this does not imply new functionality or test results.
